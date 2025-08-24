@@ -1,0 +1,6 @@
+# Ignore Maven build folder
+/target/
+
+# Ignore sensitive Google OAuth credentials
+/tokens/
+/src/main/resources/client_secret.json
